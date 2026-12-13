@@ -19,11 +19,11 @@ Working repo for the Spotter Machine Learning Engineer assessment (freight rate 
 
 ```bash
 python -m pip install -r requirements.txt
-python score.py --predictions validation_predictions.csv --december-predictions data/december_chart_inputs.csv
+python score.py --predictions validation_predictions.csv --december-predictions data/december-chart-inputs.csv
 ```
 
 - `validation_predictions.csv` is the completed copy of `data/validation-predictions-template.csv`: exactly the columns `load_id,predicted_rate` and 12,000 rows.
-- `data/december_chart_inputs.csv` is the same file with its `predicted_rate` column filled in for all 31 days.
+- `data/december-chart-inputs.csv` is the same file with its `predicted_rate` column filled in for all 31 days.
 - The chart is written to `scorer_results/candidate_december.png`. The output directory can be changed with `--output-dir`.
 
 Python 3.9 or newer.
